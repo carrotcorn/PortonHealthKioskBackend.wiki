@@ -46,4 +46,4 @@
 
 # Use Case Diagram
 
-![Porton Health Use Case Diagram](docs/images/UseCaseDiagram.png)
+![Porton Health Use Case Diagram](https://i.imgur.com/Zp45FLL.png)
